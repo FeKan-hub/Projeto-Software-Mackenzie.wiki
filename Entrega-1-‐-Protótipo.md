@@ -1,6 +1,9 @@
 Projeto: Serviço de Assinatura de Feira Semanal
+
 Disciplina: Projeto de Software
+
 Aluno: Felipe Kanamaru de Oliveira
+
 RA: 10435742
 
 1. Introdução
