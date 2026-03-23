@@ -23,4 +23,4 @@ Como este projeto está sendo realizado individualmente, todas as funções abai
 - Gravação do vídeo explicativo.
 
  4. Vídeo de Apresentação
-https://app.clipchamp.com/consumer/editor?driveId=a2c50972f50886e3&folderId=A2C50972F50886E3!sb84fee0f88a147e3aaef811878049aea&itemId=A2C50972F50886E3!s5125156edd024f0b8360cb9c403fdb61
+https://1drv.ms/f/c/a2c50972f50886e3/IgAP7k-4oYjjR6rvgRh4BJrqAUh_HmKvFuryqnhVKGhW8M8?e=IF0GGL
