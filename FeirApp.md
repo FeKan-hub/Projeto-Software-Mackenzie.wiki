@@ -12,8 +12,7 @@ O objetivo é permitir que o usuário escolha um plano, monte sua cesta e receba
 
 2. Fluxo Principal (Caminho Feliz)
 *Abaixo está o link para o protótipo no figma
-
-https://www.figma.com/proto/diu7X2s37wiv4SsTUclNRf/Sem-t%C3%ADtulo?node-id=31-513&p=f&t=eaGR5lABzJbiHD99-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1
+https://www.figma.com/design/diu7X2s37wiv4SsTUclNRf/FeirApp?node-id=0-1&t=b6yK3QmmuhW4dwR5-1
 
 3. Distribuição de Responsabilidades
 Como este projeto está sendo realizado individualmente, todas as funções abaixo foram executadas por mim:
