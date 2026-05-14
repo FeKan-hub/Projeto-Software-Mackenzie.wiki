@@ -22,4 +22,4 @@ Como este projeto está sendo realizado individualmente, todas as funções abai
 - Gravação do vídeo explicativo.
 
  4. Vídeo de Apresentação
-https://uploadnow.io/f/wRfQ0x5
+https://youtube.com/shorts/PghLXzM31jk?feature=share
