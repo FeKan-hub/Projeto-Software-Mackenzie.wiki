@@ -11,8 +11,7 @@ Abaixo está o link para o vídeo explicativo apresentando o fluxo das telas no 
 Para o desenvolvimento, foram utilizados os seguintes artefatos:
 * **Diagrama de Classes de Domínio:** Define a estrutura estática do sistema.
 * **Diagrama de Sequência:** Define o comportamento dinâmico e as mensagens entre objetos.
-* **Protótipo Figma:** [Link para o Protótipo][(https://www.figma.com/design/diu7X2s37wiv4SsTUclNRf/FeirApp?node-id=0-1&t=b6yK3QmmuhW4dwR5-1)](https://www.figma.com/design/diu7X2s37wiv4SsTUclNRf/FeirApp?node-id=0-1&t=b6yK3QmmuhW4dwR5-1)
-
+* **Protótipo Figma:** [Link para o Protótipo] https://www.figma.com/design/diu7X2s37wiv4SsTUclNRf/FeirApp?node-id=0-1&t=b6yK3QmmuhW4dwR5-1
 ---
 
 ## 3. Dicionário de Classes (Implementadas)
