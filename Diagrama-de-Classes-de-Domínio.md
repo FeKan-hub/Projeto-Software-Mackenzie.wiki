@@ -8,6 +8,7 @@ Esta página apresenta o Diagrama de Classes de Domínio para o sistema FeirApp 
 
 
 3. Dicionário de Classes
+
 Produto: Representa os itens individuais disponíveis para venda (ex: frutas, legumes).
 
 Atributos: categoria (String), preco (Double), nome (String).
