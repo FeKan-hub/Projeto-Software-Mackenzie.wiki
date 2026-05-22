@@ -17,7 +17,7 @@ Item: Entidade associativa que define a quantidade de um produto específico den
 
 Atributo: quantidade (Integer).
 
-Cesta: Agrupamento de itens que compõe a seleção de produtos do usuário.
+Cesta: AComposição de itens que compõe a seleção de produtos do usuário.
 
 Atributo: quantidadeDeItem (Integer).
 
