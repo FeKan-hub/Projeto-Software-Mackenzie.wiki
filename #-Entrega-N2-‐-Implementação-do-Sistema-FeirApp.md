@@ -3,7 +3,7 @@ Este documento apresenta a implementação prática do sistema **FeirApp**, cone
 ## 1. Vídeo de Demonstração
 Abaixo está o link para o vídeo explicativo apresentando o fluxo das telas no Figma e a execução do código Java com persistência de dados.
 
-> [Assista aqui ao vídeo de demonstração no YouTube]https:
+> [Assista aqui ao vídeo de demonstração no YouTube]https://youtu.be/xSL56Eisibw
 
 ---
 
